@@ -8,6 +8,7 @@
     "email": "hello@vibelaunch.live"
   },
   "homepage": "https://vibelaunch.live/",
+  "privacyPolicyUrl": "https://vibelaunch.live/privacy/",
   "repository": "https://github.com/Tcmagee/vibelaunch-claude-code-plugin",
   "license": "MIT",
   "keywords": [
