@@ -1,15 +1,12 @@
 # Security
 
-Please report suspected vulnerabilities privately to `hello@vibelaunch.live`. Do not include access tokens, private app source, visitor data, or reviewer credentials in a public issue.
+Report vulnerabilities privately to `hello@vibelaunch.live`. Keep sign-in details, private source and visitor data out of public issues and reports.
 
-The public plugin package contains only connector metadata. Authentication happens through the production VibeLaunch OAuth flow; no bearer token belongs in the repository.
+## Review changes
 
-## Keeping changes safe
+- This package contains two skills, documentation and connector metadata. Review new executable code, dependencies and permission changes separately.
+- Keep the production endpoint and OAuth scope unchanged unless separately reviewed. Never store authentication data or customer files in the repository.
+- Use a branch and pull request. Inspect the entire staged file list and diff, including generated files. Local ignore rules cannot prevent every accidental disclosure.
+- Keep GitHub secret scanning and push protection enabled. Scan the full history with Gitleaks before each release and resolve any findings.
 
-- Keep this package limited to public connector metadata and documentation. Review any new hooks, scripts, dependencies, or tool permissions as a separate security change.
-- Keep `.mcp.json` pointed at `https://mcp.vibelaunch.live/mcp`. Never add authentication headers, tokens, passwords, or customer data; users authenticate through OAuth.
-- Use a branch and pull request for changes to `main`. Review the complete diff and staged file list before merging, including generated files.
-- Keep GitHub secret scanning and push protection enabled. The ignore file catches common local credential files, but does not prevent a forced add or secrets pasted into another file.
-- Before publishing a change, scan the repository history with `gitleaks git . --log-opts='--all' --redact --ignore-gitleaks-allow` and resolve any findings.
-
-If a real credential is published, revoke or rotate it immediately. Deleting the file or making the repository private does not remove copies already downloaded. Follow up with history cleanup where appropriate, without posting the credential in an issue or pull request.
+If a secret becomes public, revoke or rotate it immediately. Clean up the history and account for existing copies. Never include the exposed value in a report or pull request.

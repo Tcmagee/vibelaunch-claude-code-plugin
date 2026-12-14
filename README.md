@@ -4,17 +4,11 @@
 working link you can share. Ask Claude to build something, say "publish this",
 and you get a live address. Ask for changes later and the same link updates.
 
-## Install
+## Get started
 
-```bash
-claude plugin marketplace add Tcmagee/vibelaunch-claude-code-plugin
-claude plugin install vibelaunch@vibelaunch
-```
-
-Or load it from a local checkout with `claude --plugin-dir .`.
-
-The first time Claude uses VibeLaunch, it asks you to sign in. Run `/mcp` if
-you need to sign in again. Your credentials never go into this repository.
+Follow the [Claude Code setup guide](https://vibelaunch.live/guides/publish-from-claude-code/).
+Sign in to VibeLaunch when prompted. Anyone with the link can open a public app,
+so check the files and audience before sharing.
 
 ## Try it
 
@@ -30,7 +24,7 @@ you need to sign in again. Your credentials never go into this repository.
 - **`vibelaunch` skill**: publishes, updates at the same link, and checks or fixes live apps.
 - **`build-vibelaunch-app` skill**: builds or improves an app so it works once published.
 
-No hooks, scripts or bundled credentials.
+Authentication happens in your browser through OAuth.
 
 ## What publishes well
 
@@ -52,5 +46,3 @@ secrets are not. See [current launch limits](https://vibelaunch.live/pricing/).
 [Privacy](https://vibelaunch.live/privacy/) ·
 [Terms](https://vibelaunch.live/terms/) ·
 Security reports: `hello@vibelaunch.live`
-
-To check the package before a release: `claude plugin validate .`
