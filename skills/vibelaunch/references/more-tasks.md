@@ -23,5 +23,3 @@ Only delete an app the user named and asked to remove. The first `delete_app` ca
 - Simple saved records shared across visitors work through VibeLaunch's built-in storage. If generated code has Supabase placeholders for simple table reads and writes, publish it as-is and VibeLaunch translates them.
 - Not supported: custom server code, payments, server secrets, background jobs, regulated sensitive records. Say which requirement doesn't fit and offer the closest working version. Don't quietly drop the requirement.
 - Uploaded image files may be refused while image checks are unavailable. Prefer CSS, emoji, inline SVG or remote images the user owns.
-
-Current product details: https://vibelaunch.live/llms-full.txt

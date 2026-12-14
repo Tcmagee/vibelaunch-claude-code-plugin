@@ -1,7 +1,7 @@
 # Local tooling, scratch files, and generated archives
 .DS_Store
-.idea/
-.vscode/
+.*/
+!/.claude-plugin/
 node_modules/
 work/
 output/
